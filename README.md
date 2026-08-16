@@ -90,7 +90,7 @@ Zero-to-production solo build with React.js, Node.js, and MySQL. OAuth 2.0 integ
 ### 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhishekkr1025">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/abhishek-kumar-a13086200">LinkedIn</a> ·
   <a href="https://twitter.com/abhishekKr102">X (Twitter)</a> ·
   <a href="mailto:abhishekkr1025@gmail.com">Email</a>
 </p>
